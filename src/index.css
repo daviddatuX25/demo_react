@@ -1,0 +1,95 @@
+:root {
+  /* Font and typography */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Theme colors inspired by presentation (maroon and white) */
+  color-scheme: light dark;
+  --primary-color: #4A2C2A; /* Dark maroon from slides */
+  --background-color: #FFFFFF; /* White background */
+  --text-color: rgba(74, 44, 42, 0.87); /* Adjusted text color for readability */
+  --accent-color: #8B4513; /* Lighter maroon accent */
+  --hover-color: #6B2E1E; /* Darker maroon for hover */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: var(--primary-color);
+}
+
+a {
+  font-weight: 500;
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--hover-color);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--accent-color);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+button:hover {
+  border-color: var(--hover-color);
+  background-color: var(--hover-color);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto var(--accent-color);
+}
+
+/* Light mode adjustments */
+@media (prefers-color-scheme: light) {
+  :root {
+    --background-color: #F5F5F5; /* Light gray background */
+    --text-color: #4A2C2A; /* Dark maroon text */
+    --primary-color: #8B4513; /* Lighter maroon */
+    --accent-color: #6B2E1E; /* Adjusted accent */
+    --hover-color: #4A2C2A; /* Darker maroon */
+  }
+
+  button {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+  }
+
+  a:hover {
+    color: var(--hover-color);
+  }
+}
+
+/* Custom class for demo consistency with presentation */
+.myClass {
+  color: var(--accent-color);
+  font-size: 1.5em;
+  padding: 10px;
+  background-color: rgba(139, 69, 19, 0.1);
+}
